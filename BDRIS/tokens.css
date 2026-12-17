@@ -1,0 +1,221 @@
+/* BDRIS v1 · Light · web token reference. Set lang on text elements. */
+@font-face{font-family:"Noto Sans Bengali";font-style:normal;font-weight:100 900;src:url("assets/fonts/noto-sans-bengali.woff2") format("woff2");font-display:swap;unicode-range:U+0964-0965,U+0980-09FF,U+200C-200D,U+25CC}
+@font-face{font-family:Roboto;font-style:normal;font-weight:100 900;src:url("assets/fonts/roboto.woff2") format("woff2");font-display:swap}
+:root{
+  --bdris-pigment-00634e: #00634E;
+  --bdris-color-primary: var(--bdris-pigment-00634e);
+  --bdris-pigment-ffffff: #FFFFFF;
+  --bdris-color-on-primary: var(--bdris-pigment-ffffff);
+  --bdris-pigment-c3f4df: #C3F4DF;
+  --bdris-color-primary-container: var(--bdris-pigment-c3f4df);
+  --bdris-pigment-00382b: #00382B;
+  --bdris-color-on-primary-container: var(--bdris-pigment-00382b);
+  --bdris-pigment-005643: #005643;
+  --bdris-color-primary-hover: var(--bdris-pigment-005643);
+  --bdris-pigment-004638: #004638;
+  --bdris-color-primary-pressed: var(--bdris-pigment-004638);
+  --bdris-pigment-445f59: #445F59;
+  --bdris-color-secondary: var(--bdris-pigment-445f59);
+  --bdris-color-on-secondary: var(--bdris-pigment-ffffff);
+  --bdris-pigment-d6eae3: #D6EAE3;
+  --bdris-color-secondary-container: var(--bdris-pigment-d6eae3);
+  --bdris-pigment-193b34: #193B34;
+  --bdris-color-on-secondary-container: var(--bdris-pigment-193b34);
+  --bdris-pigment-67447b: #67447B;
+  --bdris-color-tertiary: var(--bdris-pigment-67447b);
+  --bdris-color-on-tertiary: var(--bdris-pigment-ffffff);
+  --bdris-pigment-f3daff: #F3DAFF;
+  --bdris-color-tertiary-container: var(--bdris-pigment-f3daff);
+  --bdris-pigment-412052: #412052;
+  --bdris-color-on-tertiary-container: var(--bdris-pigment-412052);
+  --bdris-pigment-f7faf7: #F7FAF7;
+  --bdris-color-surface: var(--bdris-pigment-f7faf7);
+  --bdris-pigment-14231f: #14231F;
+  --bdris-color-on-surface: var(--bdris-pigment-14231f);
+  --bdris-pigment-43554f: #43554F;
+  --bdris-color-on-surface-variant: var(--bdris-pigment-43554f);
+  --bdris-color-surface-lowest: var(--bdris-pigment-ffffff);
+  --bdris-pigment-f0f5f1: #F0F5F1;
+  --bdris-color-surface-low: var(--bdris-pigment-f0f5f1);
+  --bdris-pigment-e9f0eb: #E9F0EB;
+  --bdris-color-surface-container: var(--bdris-pigment-e9f0eb);
+  --bdris-pigment-e1eae4: #E1EAE4;
+  --bdris-color-surface-high: var(--bdris-pigment-e1eae4);
+  --bdris-pigment-dae4de: #DAE4DE;
+  --bdris-color-surface-highest: var(--bdris-pigment-dae4de);
+  --bdris-pigment-233630: #233630;
+  --bdris-color-inverse-surface: var(--bdris-pigment-233630);
+  --bdris-pigment-f1f8f4: #F1F8F4;
+  --bdris-color-inverse-on-surface: var(--bdris-pigment-f1f8f4);
+  --bdris-pigment-91dabf: #91DABF;
+  --bdris-color-inverse-primary: var(--bdris-pigment-91dabf);
+  --bdris-pigment-697d75: #697D75;
+  --bdris-color-outline: var(--bdris-pigment-697d75);
+  --bdris-pigment-c7d4ce: #C7D4CE;
+  --bdris-color-outline-variant: var(--bdris-pigment-c7d4ce);
+  --bdris-pigment-1d50c2: #1D50C2;
+  --bdris-color-focus: var(--bdris-pigment-1d50c2);
+  --bdris-pigment-124cae: #124CAE;
+  --bdris-color-link: var(--bdris-pigment-124cae);
+  --bdris-pigment-ab2030: #AB2030;
+  --bdris-color-error: var(--bdris-pigment-ab2030);
+  --bdris-color-on-error: var(--bdris-pigment-ffffff);
+  --bdris-pigment-ffe2e3: #FFE2E3;
+  --bdris-color-error-container: var(--bdris-pigment-ffe2e3);
+  --bdris-pigment-680b1a: #680B1A;
+  --bdris-color-on-error-container: var(--bdris-pigment-680b1a);
+  --bdris-pigment-286222: #286222;
+  --bdris-color-success: var(--bdris-pigment-286222);
+  --bdris-pigment-dbf4ce: #DBF4CE;
+  --bdris-color-success-container: var(--bdris-pigment-dbf4ce);
+  --bdris-pigment-183f12: #183F12;
+  --bdris-color-on-success-container: var(--bdris-pigment-183f12);
+  --bdris-pigment-825000: #825000;
+  --bdris-color-warning: var(--bdris-pigment-825000);
+  --bdris-pigment-ffecc2: #FFECC2;
+  --bdris-color-warning-container: var(--bdris-pigment-ffecc2);
+  --bdris-pigment-573400: #573400;
+  --bdris-color-on-warning-container: var(--bdris-pigment-573400);
+  --bdris-pigment-154f94: #154F94;
+  --bdris-color-info: var(--bdris-pigment-154f94);
+  --bdris-pigment-e1edff: #E1EDFF;
+  --bdris-color-info-container: var(--bdris-pigment-e1edff);
+  --bdris-pigment-123d74: #123D74;
+  --bdris-color-on-info-container: var(--bdris-pigment-123d74);
+  --bdris-pigment-54645f: #54645F;
+  --bdris-color-disabled-content: var(--bdris-pigment-54645f);
+  --bdris-color-disabled-container: var(--bdris-pigment-e1eae4);
+  --bdris-pigment-071b15: #071B15;
+  --bdris-color-scrim: var(--bdris-pigment-071b15);
+  --bdris-unit-0: 0px;
+  --bdris-space-0: var(--bdris-unit-0);
+  --bdris-unit-2: 2px;
+  --bdris-space-2: var(--bdris-unit-2);
+  --bdris-unit-4: 4px;
+  --bdris-space-4: var(--bdris-unit-4);
+  --bdris-unit-8: 8px;
+  --bdris-space-8: var(--bdris-unit-8);
+  --bdris-unit-12: 12px;
+  --bdris-space-12: var(--bdris-unit-12);
+  --bdris-unit-16: 16px;
+  --bdris-space-16: var(--bdris-unit-16);
+  --bdris-unit-20: 20px;
+  --bdris-space-20: var(--bdris-unit-20);
+  --bdris-unit-24: 24px;
+  --bdris-space-24: var(--bdris-unit-24);
+  --bdris-unit-32: 32px;
+  --bdris-space-32: var(--bdris-unit-32);
+  --bdris-unit-40: 40px;
+  --bdris-space-40: var(--bdris-unit-40);
+  --bdris-unit-48: 48px;
+  --bdris-space-48: var(--bdris-unit-48);
+  --bdris-unit-56: 56px;
+  --bdris-space-56: var(--bdris-unit-56);
+  --bdris-unit-64: 64px;
+  --bdris-space-64: var(--bdris-unit-64);
+  --bdris-unit-80: 80px;
+  --bdris-space-80: var(--bdris-unit-80);
+  --bdris-unit-96: 96px;
+  --bdris-space-96: var(--bdris-unit-96);
+  --bdris-radius-none: var(--bdris-unit-0);
+  --bdris-radius-xs: var(--bdris-unit-4);
+  --bdris-radius-sm: var(--bdris-unit-8);
+  --bdris-radius-md: var(--bdris-unit-12);
+  --bdris-radius-lg: var(--bdris-unit-16);
+  --bdris-unit-28: 28px;
+  --bdris-radius-xl: var(--bdris-unit-28);
+  --bdris-unit-999: 999px;
+  --bdris-radius-full: var(--bdris-unit-999);
+  --bdris-size-min-target: var(--bdris-unit-48);
+  --bdris-size-control: var(--bdris-unit-56);
+  --bdris-size-icon: var(--bdris-unit-24);
+  --bdris-size-icon-small: var(--bdris-unit-20);
+  --bdris-size-icon-large: var(--bdris-unit-32);
+  --bdris-unit-3: 3px;
+  --bdris-size-focus-ring: var(--bdris-unit-3);
+  --bdris-size-focus-gap: var(--bdris-unit-2);
+  --bdris-unit-1: 1px;
+  --bdris-size-stroke: var(--bdris-unit-1);
+  --bdris-size-stroke-strong: var(--bdris-unit-2);
+  --bdris-type-size-56: var(--bdris-unit-56);
+  --bdris-unit-76: 76px;
+  --bdris-type-line-76: var(--bdris-unit-76);
+  --bdris-type-line-64: var(--bdris-unit-64);
+  --bdris-unit-44: 44px;
+  --bdris-type-size-44: var(--bdris-unit-44);
+  --bdris-unit-60: 60px;
+  --bdris-type-line-60: var(--bdris-unit-60);
+  --bdris-unit-52: 52px;
+  --bdris-type-line-52: var(--bdris-unit-52);
+  --bdris-unit-36: 36px;
+  --bdris-type-size-36: var(--bdris-unit-36);
+  --bdris-type-line-44: var(--bdris-unit-44);
+  --bdris-type-size-32: var(--bdris-unit-32);
+  --bdris-type-line-48: var(--bdris-unit-48);
+  --bdris-type-line-40: var(--bdris-unit-40);
+  --bdris-type-size-28: var(--bdris-unit-28);
+  --bdris-type-line-36: var(--bdris-unit-36);
+  --bdris-type-size-24: var(--bdris-unit-24);
+  --bdris-type-line-32: var(--bdris-unit-32);
+  --bdris-unit-22: 22px;
+  --bdris-type-size-22: var(--bdris-unit-22);
+  --bdris-type-line-28: var(--bdris-unit-28);
+  --bdris-type-size-20: var(--bdris-unit-20);
+  --bdris-unit-18: 18px;
+  --bdris-type-size-18: var(--bdris-unit-18);
+  --bdris-type-line-24: var(--bdris-unit-24);
+  --bdris-type-size-16: var(--bdris-unit-16);
+  --bdris-unit-17: 17px;
+  --bdris-type-size-17: var(--bdris-unit-17);
+  --bdris-unit-26: 26px;
+  --bdris-type-line-26: var(--bdris-unit-26);
+  --bdris-unit-14: 14px;
+  --bdris-type-size-14: var(--bdris-unit-14);
+  --bdris-type-line-22: var(--bdris-unit-22);
+  --bdris-type-line-20: var(--bdris-unit-20);
+  --bdris-unit-13: 13px;
+  --bdris-type-size-13: var(--bdris-unit-13);
+  --bdris-font-bn:"Noto Sans Bengali","Roboto","Nirmala UI",sans-serif;
+  --bdris-font-en:"Roboto","Noto Sans Bengali",Arial,sans-serif;
+  --bdris-elevation-rest: none;
+  --bdris-elevation-raised: 0 1px 3px rgba(20,35,31,.14);
+  --bdris-elevation-popup: 0 4px 12px rgba(20,35,31,.16);
+  --bdris-elevation-dialog: 0 8px 24px rgba(20,35,31,.18);
+  --bdris-motion-quick: 100ms;
+  --bdris-motion-standard: 200ms;
+  --bdris-motion-emphasis: 300ms;
+  --bdris-motion-easing: cubic-bezier(0.2, 0, 0, 1);
+  --bdris-motion-reduced: 0ms;
+}
+.bdris-display-l:lang(bn){font-family:var(--bdris-font-bn);font-size:3.5rem;line-height:1.35714;font-weight:600;letter-spacing:normal}
+.bdris-display-l:lang(en){font-family:var(--bdris-font-en);font-size:3.5rem;line-height:1.14286;font-weight:600;letter-spacing:normal}
+.bdris-display-m:lang(bn){font-family:var(--bdris-font-bn);font-size:2.75rem;line-height:1.36364;font-weight:600;letter-spacing:normal}
+.bdris-display-m:lang(en){font-family:var(--bdris-font-en);font-size:2.75rem;line-height:1.18182;font-weight:600;letter-spacing:normal}
+.bdris-display-s:lang(bn){font-family:var(--bdris-font-bn);font-size:2.25rem;line-height:1.44444;font-weight:600;letter-spacing:normal}
+.bdris-display-s:lang(en){font-family:var(--bdris-font-en);font-size:2.25rem;line-height:1.22222;font-weight:600;letter-spacing:normal}
+.bdris-headline-l:lang(bn){font-family:var(--bdris-font-bn);font-size:2rem;line-height:1.5;font-weight:600;letter-spacing:normal}
+.bdris-headline-l:lang(en){font-family:var(--bdris-font-en);font-size:2rem;line-height:1.25;font-weight:600;letter-spacing:normal}
+.bdris-headline-m:lang(bn){font-family:var(--bdris-font-bn);font-size:1.75rem;line-height:1.42857;font-weight:600;letter-spacing:normal}
+.bdris-headline-m:lang(en){font-family:var(--bdris-font-en);font-size:1.75rem;line-height:1.28571;font-weight:600;letter-spacing:normal}
+.bdris-headline-s:lang(bn){font-family:var(--bdris-font-bn);font-size:1.5rem;line-height:1.5;font-weight:600;letter-spacing:normal}
+.bdris-headline-s:lang(en){font-family:var(--bdris-font-en);font-size:1.5rem;line-height:1.33333;font-weight:600;letter-spacing:normal}
+.bdris-title-l:lang(bn){font-family:var(--bdris-font-bn);font-size:1.375rem;line-height:1.45455;font-weight:600;letter-spacing:normal}
+.bdris-title-l:lang(en){font-family:var(--bdris-font-en);font-size:1.375rem;line-height:1.27273;font-weight:600;letter-spacing:normal}
+.bdris-title-m:lang(bn){font-family:var(--bdris-font-bn);font-size:1.25rem;line-height:1.6;font-weight:600;letter-spacing:normal}
+.bdris-title-m:lang(en){font-family:var(--bdris-font-en);font-size:1.125rem;line-height:1.33333;font-weight:600;letter-spacing:normal}
+.bdris-title-s:lang(bn){font-family:var(--bdris-font-bn);font-size:1.125rem;line-height:1.55556;font-weight:600;letter-spacing:normal}
+.bdris-title-s:lang(en){font-family:var(--bdris-font-en);font-size:1rem;line-height:1.5;font-weight:600;letter-spacing:normal}
+.bdris-body-l:lang(bn){font-family:var(--bdris-font-bn);font-size:1.125rem;line-height:1.77778;font-weight:400;letter-spacing:normal}
+.bdris-body-l:lang(en){font-family:var(--bdris-font-en);font-size:1.125rem;line-height:1.55556;font-weight:400;letter-spacing:normal}
+.bdris-body-m:lang(bn){font-family:var(--bdris-font-bn);font-size:1.0625rem;line-height:1.64706;font-weight:400;letter-spacing:normal}
+.bdris-body-m:lang(en){font-family:var(--bdris-font-en);font-size:1rem;line-height:1.5;font-weight:400;letter-spacing:normal}
+.bdris-body-s:lang(bn){font-family:var(--bdris-font-bn);font-size:1rem;line-height:1.625;font-weight:400;letter-spacing:normal}
+.bdris-body-s:lang(en){font-family:var(--bdris-font-en);font-size:0.875rem;line-height:1.57143;font-weight:400;letter-spacing:normal}
+.bdris-label-l:lang(bn){font-family:var(--bdris-font-bn);font-size:1.0625rem;line-height:1.64706;font-weight:600;letter-spacing:normal}
+.bdris-label-l:lang(en){font-family:var(--bdris-font-en);font-size:1rem;line-height:1.5;font-weight:600;letter-spacing:normal}
+.bdris-label-m:lang(bn){font-family:var(--bdris-font-bn);font-size:1rem;line-height:1.5;font-weight:500;letter-spacing:normal}
+.bdris-label-m:lang(en){font-family:var(--bdris-font-en);font-size:0.875rem;line-height:1.42857;font-weight:500;letter-spacing:normal}
+.bdris-label-s:lang(bn){font-family:var(--bdris-font-bn);font-size:0.875rem;line-height:1.57143;font-weight:500;letter-spacing:normal}
+.bdris-label-s:lang(en){font-family:var(--bdris-font-en);font-size:0.8125rem;line-height:1.53846;font-weight:500;letter-spacing:normal}
+@media(prefers-reduced-motion: reduce){:root{--bdris-motion-quick:0ms;--bdris-motion-standard:0ms;--bdris-motion-emphasis:0ms}}
+

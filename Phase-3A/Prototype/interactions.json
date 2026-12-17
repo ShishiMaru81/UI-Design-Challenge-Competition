@@ -1,0 +1,5611 @@
+{
+  "meta": {
+    "Desktophome": {
+      "id": "1140390738:5",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  01  /  A1.3 • নাগরিক সেবা",
+      "start": true,
+      "flow": "Desktop",
+      "content": 1688
+    },
+    "Desktoplookup": {
+      "id": "1140390738:467",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  02  /  01 • নিবন্ধন খুঁজুন",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1150
+    },
+    "Desktopfound": {
+      "id": "1140390738:618",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  03  /  01 • নমুনা নিবন্ধন",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1150
+    },
+    "Desktopbefore": {
+      "id": "1140390738:768",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  04  /  নাম লিখুন",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1444
+    },
+    "Desktopedit": {
+      "id": "1140390738:960",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  05  /  B2.3 • তথ্য সংশোধন",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1444
+    },
+    "Desktopdocument": {
+      "id": "1140390738:1173",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  06  /  03 • প্রমাণপত্র",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1218
+    },
+    "Desktopfile": {
+      "id": "1140390738:1320",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  07  /  03 • ছবি যোগ হয়েছে",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1218
+    },
+    "Desktopreview": {
+      "id": "1140390738:1467",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  08  /  04 • আবেদন যাচাই",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1386
+    },
+    "Desktopverify": {
+      "id": "1140390738:1629",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  09  /  04 • নমুনা কোড",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1490
+    },
+    "Desktopready": {
+      "id": "1140390738:1796",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  10  /  04 • জমা দেওয়ার আগে",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1532
+    },
+    "Desktopdone": {
+      "id": "1140390738:1964",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  11  /  সম্পন্ন • নমুনা আবেদন",
+      "start": false,
+      "flow": "Desktop",
+      "content": 888
+    },
+    "Desktopinvalid": {
+      "id": "1140390738:2064",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  12  /  01 • অসম্পূর্ণ তথ্য",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1256
+    },
+    "Desktopretained": {
+      "id": "1140390738:2217",
+      "width": 1440,
+      "height": 900,
+      "sheet": false,
+      "title": "Desktop  /  13  /  সংশোধন • ছবি সংরক্ষিত",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1444
+    },
+    "Desktopsearch": {
+      "id": "1140390738:2428",
+      "width": 500,
+      "height": 404,
+      "sheet": true,
+      "title": "Desktop  /  01  /  সেবা খুঁজুন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopmenu": {
+      "id": "1140390738:2447",
+      "width": 500,
+      "height": 404,
+      "sheet": true,
+      "title": "Desktop  /  02  /  নাগরিক সেবা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopcontinueMenu": {
+      "id": "1140390738:2466",
+      "width": 500,
+      "height": 370,
+      "sheet": true,
+      "title": "Desktop  /  03  /  আবেদন চলছে",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktophelp": {
+      "id": "1140390738:2482",
+      "width": 500,
+      "height": 464,
+      "sheet": true,
+      "title": "Desktop  /  04  /  নিবন্ধন সহায়তা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopoffice": {
+      "id": "1140390738:2504",
+      "width": 500,
+      "height": 380,
+      "sheet": true,
+      "title": "Desktop  /  05  /  নিবন্ধন কার্যালয় খুঁজুন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopabroad": {
+      "id": "1140390738:2514",
+      "width": 500,
+      "height": 380,
+      "sheet": true,
+      "title": "Desktop  /  06  /  প্রবাসীদের জন্য",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopparents": {
+      "id": "1140390738:2524",
+      "width": 500,
+      "height": 380,
+      "sheet": true,
+      "title": "Desktop  /  07  /  বাবা বা মায়ের নাম সংশোধন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopphone": {
+      "id": "1140390738:2534",
+      "width": 500,
+      "height": 388,
+      "sheet": true,
+      "title": "Desktop  /  08  /  মোবাইল নম্বর যুক্ত নেই?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopproof": {
+      "id": "1140390738:2547",
+      "width": 500,
+      "height": 354,
+      "sheet": true,
+      "title": "Desktop  /  09  /  কোন প্রমাণপত্র লাগবে?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopaccess": {
+      "id": "1140390738:2557",
+      "width": 500,
+      "height": 336,
+      "sheet": true,
+      "title": "Desktop  /  10  /  প্রবেশগম্যতা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopenglish": {
+      "id": "1140390738:2570",
+      "width": 500,
+      "height": 328,
+      "sheet": true,
+      "title": "Desktop  /  11  /  Birth record correction",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktoplogin": {
+      "id": "1140390738:2580",
+      "width": 500,
+      "height": 250,
+      "sheet": true,
+      "title": "Desktop  /  12  /  লগইন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopprivacy": {
+      "id": "1140390738:2590",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  13  /  গোপনীয়তা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktoprules": {
+      "id": "1140390738:2600",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  14  /  আইন ও বিধিমালা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopdeath": {
+      "id": "1140390738:2610",
+      "width": 500,
+      "height": 344,
+      "sheet": true,
+      "title": "Desktop  /  15  /  মৃত্যু নিবন্ধন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopfaqFix": {
+      "id": "1140390738:2626",
+      "width": 500,
+      "height": 336,
+      "sheet": true,
+      "title": "Desktop  /  16  /  সনদে ভুল আছে?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopnumber": {
+      "id": "1140390738:2639",
+      "width": 500,
+      "height": 328,
+      "sheet": true,
+      "title": "Desktop  /  17  /  নিবন্ধন নম্বর কোথায় পাব?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopfees": {
+      "id": "1140390738:2649",
+      "width": 500,
+      "height": 302,
+      "sheet": true,
+      "title": "Desktop  /  18  /  সরকারি ফি",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopnewBirth": {
+      "id": "1140390738:2659",
+      "width": 500,
+      "height": 336,
+      "sheet": true,
+      "title": "Desktop  /  19  /  নতুন জন্ম নিবন্ধন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopnewDeath": {
+      "id": "1140390738:2672",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  20  /  নতুন মৃত্যু নিবন্ধন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopdeathEdit": {
+      "id": "1140390738:2682",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  21  /  মৃত্যু নিবন্ধন সংশোধন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopstatus": {
+      "id": "1140390738:2692",
+      "width": 500,
+      "height": 302,
+      "sheet": true,
+      "title": "Desktop  /  22  /  আবেদনের অবস্থা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopcheck": {
+      "id": "1140390738:2702",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  23  /  সনদ যাচাই",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopreprint": {
+      "id": "1140390738:2712",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  24  /  সনদ পুনর্মুদ্রণ",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopprint": {
+      "id": "1140390738:2722",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  25  /  আবেদনপত্র প্রিন্ট",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopcancel": {
+      "id": "1140390738:2732",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  26  /  সনদ বাতিলের নির্দেশনা",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopmissing": {
+      "id": "1140390738:2742",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  27  /  আগে তথ্য দিন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktoppreview": {
+      "id": "1140390738:2752",
+      "width": 500,
+      "height": 328,
+      "sheet": true,
+      "title": "Desktop  /  28  /  সংযুক্ত প্রমাণপত্র",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopbadfile": {
+      "id": "1140390738:2762",
+      "width": 500,
+      "height": 250,
+      "sheet": true,
+      "title": "Desktop  /  29  /  ছবি যোগ করা হয়নি",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopremoveFile": {
+      "id": "1140390738:2772",
+      "width": 500,
+      "height": 310,
+      "sheet": true,
+      "title": "Desktop  /  30  /  ছবি বাদ দেবেন?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopremove": {
+      "id": "1140390738:2785",
+      "width": 500,
+      "height": 310,
+      "sheet": true,
+      "title": "Desktop  /  31  /  সংশোধন বাদ দেবেন?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopremoveKept": {
+      "id": "1140390738:2798",
+      "width": 500,
+      "height": 310,
+      "sheet": true,
+      "title": "Desktop  /  32  /  সংশোধন বাদ দেবেন?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopchange": {
+      "id": "1140390738:2811",
+      "width": 500,
+      "height": 310,
+      "sheet": true,
+      "title": "Desktop  /  33  /  নিবন্ধন বদলাবেন?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopabandon": {
+      "id": "1140390738:2824",
+      "width": 500,
+      "height": 310,
+      "sheet": true,
+      "title": "Desktop  /  34  /  হোমে ফিরবেন?",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopfieldEmpty": {
+      "id": "1140390738:2837",
+      "width": 500,
+      "height": 362,
+      "sheet": true,
+      "title": "Desktop  /  35  /  নিবন্ধিত ব্যক্তির নাম",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopwhyEmpty": {
+      "id": "1140390738:2850",
+      "width": 500,
+      "height": 310,
+      "sheet": true,
+      "title": "Desktop  /  36  /  সংশোধনের কারণ",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopfield": {
+      "id": "1140390738:2863",
+      "width": 500,
+      "height": 362,
+      "sheet": true,
+      "title": "Desktop  /  37  /  নিবন্ধিত ব্যক্তির নাম",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopwhy": {
+      "id": "1140390738:2876",
+      "width": 500,
+      "height": 284,
+      "sheet": true,
+      "title": "Desktop  /  38  /  সংশোধনের কারণ",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopfieldKept": {
+      "id": "1140390738:2889",
+      "width": 500,
+      "height": 362,
+      "sheet": true,
+      "title": "Desktop  /  39  /  নিবন্ধিত ব্যক্তির নাম",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopwhyKept": {
+      "id": "1140390738:2902",
+      "width": 500,
+      "height": 284,
+      "sheet": true,
+      "title": "Desktop  /  40  /  সংশোধনের কারণ",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Desktopmore": {
+      "id": "1140390738:2915",
+      "width": 500,
+      "height": 302,
+      "sheet": true,
+      "title": "Desktop  /  41  /  আরও তথ্য সংশোধন",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "DesktopotpHelp": {
+      "id": "1140390738:2925",
+      "width": 500,
+      "height": 276,
+      "sheet": true,
+      "title": "Desktop  /  42  /  যাচাই কোড",
+      "start": false,
+      "flow": "Desktop"
+    },
+    "Mobilehome": {
+      "id": "1140390738:2935",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  01  /  A1.3 • নাগরিক সেবা",
+      "start": true,
+      "flow": "Mobile",
+      "content": 2168
+    },
+    "Mobilelookup": {
+      "id": "1140390738:3305",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  02  /  01 • নিবন্ধন খুঁজুন",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1094,
+      "dock": true
+    },
+    "Mobilefound": {
+      "id": "1140390738:3416",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  03  /  01 • নমুনা নিবন্ধন",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1094,
+      "dock": true
+    },
+    "Mobilebefore": {
+      "id": "1140390738:3527",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  04  /  নাম লিখুন",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1612,
+      "dock": true
+    },
+    "Mobileedit": {
+      "id": "1140390738:3669",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  05  /  B2.3 • তথ্য সংশোধন",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1650,
+      "dock": true
+    },
+    "Mobiledocument": {
+      "id": "1140390738:3817",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  06  /  03 • প্রমাণপত্র",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1104,
+      "dock": true
+    },
+    "Mobilefile": {
+      "id": "1140390738:3925",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  07  /  03 • ছবি যোগ হয়েছে",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1104,
+      "dock": true
+    },
+    "Mobilereview": {
+      "id": "1140390738:4033",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  08  /  04 • আবেদন যাচাই",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1272,
+      "dock": true
+    },
+    "Mobileverify": {
+      "id": "1140390738:4157",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  09  /  04 • নমুনা কোড",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1376,
+      "dock": true
+    },
+    "Mobileready": {
+      "id": "1140390738:4286",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  10  /  04 • জমা দেওয়ার আগে",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1418,
+      "dock": true
+    },
+    "Mobiledone": {
+      "id": "1140390738:4416",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  11  /  সম্পন্ন • নমুনা আবেদন",
+      "start": false,
+      "flow": "Mobile",
+      "content": 958
+    },
+    "Mobileinvalid": {
+      "id": "1140390738:4494",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  12  /  01 • অসম্পূর্ণ তথ্য",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1200,
+      "dock": true
+    },
+    "Mobileretained": {
+      "id": "1140390738:4608",
+      "width": 390,
+      "height": 692,
+      "sheet": false,
+      "title": "Mobile  /  13  /  সংশোধন • ছবি সংরক্ষিত",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1650,
+      "dock": true
+    },
+    "Mobilesearch": {
+      "id": "1140390738:4755",
+      "width": 358,
+      "height": 404,
+      "sheet": true,
+      "title": "Mobile  /  01  /  সেবা খুঁজুন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilemenu": {
+      "id": "1140390738:4774",
+      "width": 358,
+      "height": 404,
+      "sheet": true,
+      "title": "Mobile  /  02  /  নাগরিক সেবা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilecontinueMenu": {
+      "id": "1140390738:4793",
+      "width": 358,
+      "height": 370,
+      "sheet": true,
+      "title": "Mobile  /  03  /  আবেদন চলছে",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilehelp": {
+      "id": "1140390738:4809",
+      "width": 358,
+      "height": 464,
+      "sheet": true,
+      "title": "Mobile  /  04  /  নিবন্ধন সহায়তা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileoffice": {
+      "id": "1140390738:4831",
+      "width": 358,
+      "height": 380,
+      "sheet": true,
+      "title": "Mobile  /  05  /  নিবন্ধন কার্যালয় খুঁজুন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileabroad": {
+      "id": "1140390738:4841",
+      "width": 358,
+      "height": 380,
+      "sheet": true,
+      "title": "Mobile  /  06  /  প্রবাসীদের জন্য",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileparents": {
+      "id": "1140390738:4851",
+      "width": 358,
+      "height": 380,
+      "sheet": true,
+      "title": "Mobile  /  07  /  বাবা বা মায়ের নাম সংশোধন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilephone": {
+      "id": "1140390738:4861",
+      "width": 358,
+      "height": 388,
+      "sheet": true,
+      "title": "Mobile  /  08  /  মোবাইল নম্বর যুক্ত নেই?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileproof": {
+      "id": "1140390738:4874",
+      "width": 358,
+      "height": 354,
+      "sheet": true,
+      "title": "Mobile  /  09  /  কোন প্রমাণপত্র লাগবে?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileaccess": {
+      "id": "1140390738:4884",
+      "width": 358,
+      "height": 336,
+      "sheet": true,
+      "title": "Mobile  /  10  /  প্রবেশগম্যতা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileenglish": {
+      "id": "1140390738:4897",
+      "width": 358,
+      "height": 328,
+      "sheet": true,
+      "title": "Mobile  /  11  /  Birth record correction",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilelogin": {
+      "id": "1140390738:4907",
+      "width": 358,
+      "height": 250,
+      "sheet": true,
+      "title": "Mobile  /  12  /  লগইন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileprivacy": {
+      "id": "1140390738:4917",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  13  /  গোপনীয়তা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilerules": {
+      "id": "1140390738:4927",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  14  /  আইন ও বিধিমালা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobiledeath": {
+      "id": "1140390738:4937",
+      "width": 358,
+      "height": 344,
+      "sheet": true,
+      "title": "Mobile  /  15  /  মৃত্যু নিবন্ধন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilefaqFix": {
+      "id": "1140390738:4953",
+      "width": 358,
+      "height": 336,
+      "sheet": true,
+      "title": "Mobile  /  16  /  সনদে ভুল আছে?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilenumber": {
+      "id": "1140390738:4966",
+      "width": 358,
+      "height": 328,
+      "sheet": true,
+      "title": "Mobile  /  17  /  নিবন্ধন নম্বর কোথায় পাব?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilefees": {
+      "id": "1140390738:4976",
+      "width": 358,
+      "height": 302,
+      "sheet": true,
+      "title": "Mobile  /  18  /  সরকারি ফি",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilenewBirth": {
+      "id": "1140390738:4986",
+      "width": 358,
+      "height": 336,
+      "sheet": true,
+      "title": "Mobile  /  19  /  নতুন জন্ম নিবন্ধন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilenewDeath": {
+      "id": "1140390738:4999",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  20  /  নতুন মৃত্যু নিবন্ধন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobiledeathEdit": {
+      "id": "1140390738:5009",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  21  /  মৃত্যু নিবন্ধন সংশোধন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilestatus": {
+      "id": "1140390738:5019",
+      "width": 358,
+      "height": 302,
+      "sheet": true,
+      "title": "Mobile  /  22  /  আবেদনের অবস্থা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilecheck": {
+      "id": "1140390738:5029",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  23  /  সনদ যাচাই",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilereprint": {
+      "id": "1140390738:5039",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  24  /  সনদ পুনর্মুদ্রণ",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileprint": {
+      "id": "1140390738:5049",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  25  /  আবেদনপত্র প্রিন্ট",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilecancel": {
+      "id": "1140390738:5059",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  26  /  সনদ বাতিলের নির্দেশনা",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilemissing": {
+      "id": "1140390738:5069",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  27  /  আগে তথ্য দিন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilepreview": {
+      "id": "1140390738:5079",
+      "width": 358,
+      "height": 328,
+      "sheet": true,
+      "title": "Mobile  /  28  /  সংযুক্ত প্রমাণপত্র",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilebadfile": {
+      "id": "1140390738:5089",
+      "width": 358,
+      "height": 250,
+      "sheet": true,
+      "title": "Mobile  /  29  /  ছবি যোগ করা হয়নি",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobileremoveFile": {
+      "id": "1140390738:5099",
+      "width": 358,
+      "height": 310,
+      "sheet": true,
+      "title": "Mobile  /  30  /  ছবি বাদ দেবেন?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileremove": {
+      "id": "1140390738:5112",
+      "width": 358,
+      "height": 310,
+      "sheet": true,
+      "title": "Mobile  /  31  /  সংশোধন বাদ দেবেন?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobileremoveKept": {
+      "id": "1140390738:5125",
+      "width": 358,
+      "height": 310,
+      "sheet": true,
+      "title": "Mobile  /  32  /  সংশোধন বাদ দেবেন?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilechange": {
+      "id": "1140390738:5138",
+      "width": 358,
+      "height": 310,
+      "sheet": true,
+      "title": "Mobile  /  33  /  নিবন্ধন বদলাবেন?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobileabandon": {
+      "id": "1140390738:5151",
+      "width": 358,
+      "height": 310,
+      "sheet": true,
+      "title": "Mobile  /  34  /  হোমে ফিরবেন?",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilefieldEmpty": {
+      "id": "1140390738:5164",
+      "width": 358,
+      "height": 362,
+      "sheet": true,
+      "title": "Mobile  /  35  /  নিবন্ধিত ব্যক্তির নাম",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilewhyEmpty": {
+      "id": "1140390738:5177",
+      "width": 358,
+      "height": 310,
+      "sheet": true,
+      "title": "Mobile  /  36  /  সংশোধনের কারণ",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilefield": {
+      "id": "1140390738:5190",
+      "width": 358,
+      "height": 362,
+      "sheet": true,
+      "title": "Mobile  /  37  /  নিবন্ধিত ব্যক্তির নাম",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilewhy": {
+      "id": "1140390738:5203",
+      "width": 358,
+      "height": 284,
+      "sheet": true,
+      "title": "Mobile  /  38  /  সংশোধনের কারণ",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilefieldKept": {
+      "id": "1140390738:5216",
+      "width": 358,
+      "height": 362,
+      "sheet": true,
+      "title": "Mobile  /  39  /  নিবন্ধিত ব্যক্তির নাম",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobilewhyKept": {
+      "id": "1140390738:5229",
+      "width": 358,
+      "height": 284,
+      "sheet": true,
+      "title": "Mobile  /  40  /  সংশোধনের কারণ",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "Mobilemore": {
+      "id": "1140390738:5242",
+      "width": 358,
+      "height": 302,
+      "sheet": true,
+      "title": "Mobile  /  41  /  আরও তথ্য সংশোধন",
+      "start": false,
+      "flow": "Mobile"
+    },
+    "MobileotpHelp": {
+      "id": "1140390738:5252",
+      "width": 358,
+      "height": 276,
+      "sheet": true,
+      "title": "Mobile  /  42  /  যাচাই কোড",
+      "start": false,
+      "flow": "Mobile"
+    }
+  },
+  "jumps": [
+    {
+      "from": "Desktophome",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "Quick / Spell"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopsearch",
+      "mode": "OVERLAY",
+      "label": "Service search"
+    },
+    {
+      "from": "Desktophome",
+      "to": "DesktopfaqFix",
+      "mode": "OVERLAY",
+      "label": "FAQ / সনদে ভুল থাকলে কীভাবে ঠিক করব?"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopnumber",
+      "mode": "OVERLAY",
+      "label": "FAQ / জন্ম নিবন্ধন নম্বর কোথায় পাব?"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopphone",
+      "mode": "OVERLAY",
+      "label": "FAQ / মোবাইল নম্বর যুক্ত না থাকলে কী করব?"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopfees",
+      "mode": "OVERLAY",
+      "label": "সরকারি ফি"
+    },
+    {
+      "from": "Desktophome",
+      "to": "DesktopnewBirth",
+      "mode": "OVERLAY",
+      "label": "নতুন জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "DesktopnewDeath",
+      "mode": "OVERLAY",
+      "label": "নতুন মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "DesktopdeathEdit",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopstatus",
+      "mode": "OVERLAY",
+      "label": "Quick / Status"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopstatus",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন আবেদনের অবস্থা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopstatus",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন আবেদনের অবস্থা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopcheck",
+      "mode": "OVERLAY",
+      "label": "জন্মসনদ যাচাই"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopcheck",
+      "mode": "OVERLAY",
+      "label": "মৃত্যুসনদ যাচাই"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopreprint",
+      "mode": "OVERLAY",
+      "label": "সনদ পুনর্মুদ্রণ"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopprint",
+      "mode": "OVERLAY",
+      "label": "আবেদনপত্র প্রিন্ট"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopcancel",
+      "mode": "OVERLAY",
+      "label": "সনদ বাতিলের নির্দেশনা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "A1.3 / জন্ম নিবন্ধনের সব সেবা / 214"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "Other ways to get help"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "A1.3 / Find office / 254"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "FAQ / বিদেশ থেকে কীভাবে আবেদন করব?"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopproof",
+      "mode": "OVERLAY",
+      "label": "প্রয়োজনীয় কাগজপত্র"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktophome",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "A1.3 / মৃত্যু নিবন্ধনের সব সেবা / 214"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopfound",
+      "mode": "PRESERVE",
+      "label": "জন্ম নিবন্ধন নম্বর"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopfound",
+      "mode": "PRESERVE",
+      "label": "জন্মতারিখ"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopinvalid",
+      "mode": "PRESERVE",
+      "label": "নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopfound",
+      "mode": "PRESERVE",
+      "label": "নমুনা তথ্য বসান"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktoplookup",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopbefore",
+      "mode": "NAVIGATE",
+      "label": "নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktoplookup",
+      "mode": "PRESERVE",
+      "label": "তথ্য মুছুন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopfound",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopedit",
+      "mode": "PRESERVE",
+      "label": "নতুন বানান"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopmore",
+      "mode": "OVERLAY",
+      "label": "B2.3 / আরও তথ্য বা ঠিকানা সংশোধন / 696"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopproof",
+      "mode": "OVERLAY",
+      "label": "B2.3 / কোন প্রমাণপত্র লাগবে? / 282"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopedit",
+      "mode": "PRESERVE",
+      "label": "B2.3 / নমুনা সংশোধন বসান / 310"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "B2.3 / নিবন্ধন কার্যালয় খুঁজুন / 428"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "B2.3 / প্রবাসীদের জন্য নির্দেশনা / 428"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopparents",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাবা বা মায়ের নাম সংশোধনের নিয়ম / 428"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "B2.3 / অন্য নিবন্ধন খুঁজুন / 214"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "DesktopfieldEmpty",
+      "mode": "OVERLAY",
+      "label": "Select / নিবন্ধিত ব্যক্তির নাম (বাংলা)"
+    },
+    {
+      "from": "Desktopbefore",
+      "to": "DesktopwhyEmpty",
+      "mode": "OVERLAY",
+      "label": "Select / কারণ বেছে নিন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopfield",
+      "mode": "OVERLAY",
+      "label": "নতুন বানান"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopmore",
+      "mode": "OVERLAY",
+      "label": "B2.3 / আরও তথ্য বা ঠিকানা সংশোধন / 696"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopproof",
+      "mode": "OVERLAY",
+      "label": "B2.3 / কোন প্রমাণপত্র লাগবে? / 282"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopdocument",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / পরের ধাপ — কাগজপত্র / 310"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "B2.3 / নিবন্ধন কার্যালয় খুঁজুন / 428"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "B2.3 / প্রবাসীদের জন্য নির্দেশনা / 428"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopparents",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাবা বা মায়ের নাম সংশোধনের নিয়ম / 428"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "B2.3 / অন্য নিবন্ধন খুঁজুন / 214"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopfield",
+      "mode": "OVERLAY",
+      "label": "Select / নিবন্ধিত ব্যক্তির নাম (বাংলা)"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopfield",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সম্পাদনা করুন / 172"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopwhy",
+      "mode": "OVERLAY",
+      "label": "Select / বানান ভুল"
+    },
+    {
+      "from": "Desktopedit",
+      "to": "Desktopremove",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাদ দিন / 112"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopfile",
+      "mode": "PRESERVE",
+      "label": "নমুনা ছবি"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopproof",
+      "mode": "OVERLAY",
+      "label": "কোন প্রমাণপত্র লাগবে?"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopbadfile",
+      "mode": "OVERLAY",
+      "label": "যাচাই করতে এগিয়ে যান"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopedit",
+      "mode": "NAVIGATE",
+      "label": "তথ্য সংশোধনে ফিরুন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopdocument",
+      "to": "Desktopedit",
+      "mode": "NAVIGATE",
+      "label": "Step 2 / তথ্য সংশোধন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktoppreview",
+      "mode": "OVERLAY",
+      "label": "নমুনা ছবি"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "DesktopremoveFile",
+      "mode": "OVERLAY",
+      "label": "ছবি বাদ দিন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopreview",
+      "mode": "NAVIGATE",
+      "label": "যাচাই করতে এগিয়ে যান"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "তথ্য সংশোধনে ফিরুন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopfile",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "Step 2 / তথ্য সংশোধন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "সংশোধন বদলান"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "প্রমাণপত্র বদলান"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopverify",
+      "mode": "PRESERVE",
+      "label": "নমুনা কোড নিন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "আগের ধাপে ফিরুন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "Step 2 / তথ্য সংশোধন"
+    },
+    {
+      "from": "Desktopreview",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "Step 3 / কাগজপত্র"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "সংশোধন বদলান"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "প্রমাণপত্র বদলান"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopready",
+      "mode": "PRESERVE",
+      "label": "নমুনা যাচাই কোড"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopready",
+      "mode": "PRESERVE",
+      "label": "নমুনা কোড বসান"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "DesktopotpHelp",
+      "mode": "OVERLAY",
+      "label": "কোড নিয়ে সহায়তা"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "Step 2 / তথ্য সংশোধন"
+    },
+    {
+      "from": "Desktopverify",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "Step 3 / কাগজপত্র"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "সংশোধন বদলান"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "প্রমাণপত্র বদলান"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopdone",
+      "mode": "NAVIGATE",
+      "label": "নমুনা আবেদন জমা দিন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "DesktopotpHelp",
+      "mode": "OVERLAY",
+      "label": "কোড নিয়ে সহায়তা"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopready",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopretained",
+      "mode": "NAVIGATE",
+      "label": "Step 2 / তথ্য সংশোধন"
+    },
+    {
+      "from": "Desktopready",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "Step 3 / কাগজপত্র"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / হোমে ফিরুন / 616"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopdone",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopfound",
+      "mode": "PRESERVE",
+      "label": "জন্ম নিবন্ধন নম্বর"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopfound",
+      "mode": "PRESERVE",
+      "label": "জন্মতারিখ"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopmissing",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopfound",
+      "mode": "PRESERVE",
+      "label": "নমুনা তথ্য বসান"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সহায়তা নিন / 456"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopmenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopinvalid",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopfieldKept",
+      "mode": "OVERLAY",
+      "label": "নতুন বানান"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopmore",
+      "mode": "OVERLAY",
+      "label": "B2.3 / আরও তথ্য বা ঠিকানা সংশোধন / 696"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopproof",
+      "mode": "OVERLAY",
+      "label": "B2.3 / কোন প্রমাণপত্র লাগবে? / 282"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopfile",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / সংযুক্ত ছবি দেখুন / 310"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopcontinueMenu",
+      "mode": "OVERLAY",
+      "label": "সেবা নির্দেশিকা"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "Step 1 / নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / outline / সহায়তা / 132"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "B2.3 / নিবন্ধন কার্যালয় খুঁজুন / 428"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "B2.3 / প্রবাসীদের জন্য নির্দেশনা / 428"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopparents",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাবা বা মায়ের নাম সংশোধনের নিয়ম / 428"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktoplogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktoprules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopdeath",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 374"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোম"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "Desktopchange",
+      "mode": "OVERLAY",
+      "label": "B2.3 / অন্য নিবন্ধন খুঁজুন / 214"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopfieldKept",
+      "mode": "OVERLAY",
+      "label": "Select / নিবন্ধিত ব্যক্তির নাম (বাংলা)"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopfieldKept",
+      "mode": "OVERLAY",
+      "label": "B2.3 / সম্পাদনা করুন / 172"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopwhyKept",
+      "mode": "OVERLAY",
+      "label": "Select / বানান ভুল"
+    },
+    {
+      "from": "Desktopretained",
+      "to": "DesktopremoveKept",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাদ দিন / 112"
+    },
+    {
+      "from": "Desktopsearch",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopsearch",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Desktopsearch",
+      "to": "Desktopstatus",
+      "mode": "OVERLAY",
+      "label": "আবেদনের অবস্থা"
+    },
+    {
+      "from": "Desktopsearch",
+      "to": "Desktopcheck",
+      "mode": "OVERLAY",
+      "label": "জন্মসনদ যাচাই"
+    },
+    {
+      "from": "Desktopsearch",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopmenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopmenu",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Desktopmenu",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopmenu",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Desktopmenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "DesktopcontinueMenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopcontinueMenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "আবেদনে ফিরুন"
+    },
+    {
+      "from": "DesktopcontinueMenu",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা নিন"
+    },
+    {
+      "from": "DesktopcontinueMenu",
+      "to": "Desktopabandon",
+      "mode": "OVERLAY",
+      "label": "হোমে ফিরুন"
+    },
+    {
+      "from": "Desktophelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktophelp",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktophelp",
+      "to": "Desktopabroad",
+      "mode": "OVERLAY",
+      "label": "প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Desktophelp",
+      "to": "Desktopphone",
+      "mode": "OVERLAY",
+      "label": "মোবাইল নম্বর যুক্ত নেই"
+    },
+    {
+      "from": "Desktophelp",
+      "to": "Desktopparents",
+      "mode": "OVERLAY",
+      "label": "বাবা বা মায়ের নাম সংশোধন"
+    },
+    {
+      "from": "Desktophelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopoffice",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopoffice",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopabroad",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopabroad",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopparents",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopparents",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopphone",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopphone",
+      "to": "Desktopoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Desktopphone",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopproof",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopproof",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopaccess",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopaccess",
+      "to": "Desktophelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা নিন"
+    },
+    {
+      "from": "Desktopaccess",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopenglish",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopenglish",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "Return to Bangla"
+    },
+    {
+      "from": "Desktoplogin",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktoplogin",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopprivacy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopprivacy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktoprules",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktoprules",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopdeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopdeath",
+      "to": "DesktopnewDeath",
+      "mode": "OVERLAY",
+      "label": "নতুন মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Desktopdeath",
+      "to": "DesktopdeathEdit",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Desktopdeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "DesktopfaqFix",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopfaqFix",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "DesktopfaqFix",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopnumber",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopnumber",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopfees",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopfees",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "DesktopnewBirth",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopnewBirth",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "DesktopnewBirth",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "DesktopnewDeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopnewDeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "DesktopdeathEdit",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopdeathEdit",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopstatus",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopstatus",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopcheck",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopcheck",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopreprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopreprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopcancel",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopcancel",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopmissing",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopmissing",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "তথ্য দিতে ফিরুন"
+    },
+    {
+      "from": "Desktoppreview",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktoppreview",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Desktopbadfile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopbadfile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ছবি যোগ করতে ফিরুন"
+    },
+    {
+      "from": "DesktopremoveFile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopremoveFile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ছবি রাখুন"
+    },
+    {
+      "from": "DesktopremoveFile",
+      "to": "Desktopdocument",
+      "mode": "PRESERVE",
+      "label": "ছবি বাদ দিন"
+    },
+    {
+      "from": "Desktopremove",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopremove",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সংশোধন রাখুন"
+    },
+    {
+      "from": "Desktopremove",
+      "to": "Desktopbefore",
+      "mode": "PRESERVE",
+      "label": "বাদ দিন"
+    },
+    {
+      "from": "DesktopremoveKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopremoveKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সংশোধন রাখুন"
+    },
+    {
+      "from": "DesktopremoveKept",
+      "to": "Desktopbefore",
+      "mode": "PRESERVE",
+      "label": "বাদ দিন"
+    },
+    {
+      "from": "Desktopchange",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopchange",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "এখানেই থাকুন"
+    },
+    {
+      "from": "Desktopchange",
+      "to": "Desktoplookup",
+      "mode": "NAVIGATE",
+      "label": "অন্য নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Desktopabandon",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopabandon",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "আবেদনে থাকুন"
+    },
+    {
+      "from": "Desktopabandon",
+      "to": "Desktophome",
+      "mode": "NAVIGATE",
+      "label": "হোমে ফিরুন"
+    },
+    {
+      "from": "DesktopfieldEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopfieldEmpty",
+      "to": "Desktopedit",
+      "mode": "PRESERVE",
+      "label": "তাসনীম আক্তার চৌধুরী"
+    },
+    {
+      "from": "DesktopfieldEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "DesktopwhyEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopwhyEmpty",
+      "to": "Desktopedit",
+      "mode": "PRESERVE",
+      "label": "বানান ভুল"
+    },
+    {
+      "from": "DesktopwhyEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopfield",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopfield",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সঠিক বানান রাখুন"
+    },
+    {
+      "from": "Desktopfield",
+      "to": "Desktopremove",
+      "mode": "OVERLAY",
+      "label": "সংশোধন বাদ দিন"
+    },
+    {
+      "from": "Desktopwhy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopwhy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বানান ভুল"
+    },
+    {
+      "from": "Desktopwhy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "DesktopfieldKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopfieldKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সঠিক বানান রাখুন"
+    },
+    {
+      "from": "DesktopfieldKept",
+      "to": "DesktopremoveKept",
+      "mode": "OVERLAY",
+      "label": "সংশোধন বাদ দিন"
+    },
+    {
+      "from": "DesktopwhyKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopwhyKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বানান ভুল"
+    },
+    {
+      "from": "DesktopwhyKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Desktopmore",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Desktopmore",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "নাম সংশোধনে ফিরুন"
+    },
+    {
+      "from": "DesktopotpHelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "DesktopotpHelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "Quick / Spell"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilesearch",
+      "mode": "OVERLAY",
+      "label": "Service search"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "MobilefaqFix",
+      "mode": "OVERLAY",
+      "label": "FAQ / সনদে ভুল থাকলে কীভাবে ঠিক করব?"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilenumber",
+      "mode": "OVERLAY",
+      "label": "FAQ / জন্ম নিবন্ধন নম্বর কোথায় পাব?"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilephone",
+      "mode": "OVERLAY",
+      "label": "FAQ / মোবাইল নম্বর যুক্ত না থাকলে কী করব?"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilefees",
+      "mode": "OVERLAY",
+      "label": "সরকারি ফি"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "MobilenewBirth",
+      "mode": "OVERLAY",
+      "label": "নতুন জন্ম নিবন্ধন"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "MobilenewDeath",
+      "mode": "OVERLAY",
+      "label": "নতুন মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "MobiledeathEdit",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilestatus",
+      "mode": "OVERLAY",
+      "label": "Quick / Status"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilestatus",
+      "mode": "OVERLAY",
+      "label": "জন্ম নিবন্ধন আবেদনের অবস্থা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilestatus",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন আবেদনের অবস্থা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilecheck",
+      "mode": "OVERLAY",
+      "label": "জন্মসনদ যাচাই"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilecheck",
+      "mode": "OVERLAY",
+      "label": "মৃত্যুসনদ যাচাই"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilereprint",
+      "mode": "OVERLAY",
+      "label": "সনদ পুনর্মুদ্রণ"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileprint",
+      "mode": "OVERLAY",
+      "label": "আবেদনপত্র প্রিন্ট"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilecancel",
+      "mode": "OVERLAY",
+      "label": "সনদ বাতিলের নির্দেশনা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilemenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilemenu",
+      "mode": "OVERLAY",
+      "label": "A1.3 / জন্ম নিবন্ধনের সব সেবা / 112"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "Other ways to get help"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileoffice",
+      "mode": "OVERLAY",
+      "label": "A1.3 / Find office / 326"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "প্রবাসী সেবা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "FAQ / বিদেশ থেকে কীভাবে আবেদন করব?"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileproof",
+      "mode": "OVERLAY",
+      "label": "প্রয়োজনীয় কাগজপত্র"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobilehome",
+      "to": "Mobiledeath",
+      "mode": "OVERLAY",
+      "label": "A1.3 / মৃত্যু নিবন্ধনের সব সেবা / 112"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilefound",
+      "mode": "PRESERVE",
+      "label": "জন্ম নিবন্ধন নম্বর"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilefound",
+      "mode": "PRESERVE",
+      "label": "জন্মতারিখ"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilenumber",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন নম্বর কোথায় পাব?"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilefound",
+      "mode": "PRESERVE",
+      "label": "নমুনা তথ্য বসান"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilemenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobilelookup",
+      "to": "Mobileinvalid",
+      "mode": "PRESERVE",
+      "label": "নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilenumber",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন নম্বর কোথায় পাব?"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilelookup",
+      "mode": "PRESERVE",
+      "label": "তথ্য মুছুন"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilemenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobilefound",
+      "to": "Mobilebefore",
+      "mode": "NAVIGATE",
+      "label": "নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilechange",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বদলান / 112"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileedit",
+      "mode": "PRESERVE",
+      "label": "নতুন বানান"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilemore",
+      "mode": "OVERLAY",
+      "label": "B2.3 / আরও তথ্য বা ঠিকানা সংশোধন / 326"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileproof",
+      "mode": "OVERLAY",
+      "label": "B2.3 / কোন প্রমাণপত্র লাগবে? / 326"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilephone",
+      "mode": "OVERLAY",
+      "label": "B2.3 / মোবাইল নম্বর যুক্ত না থাকলে / 330"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "B2.3 / প্রবাসীদের জন্য নির্দেশনা / 330"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileparents",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাবা বা মায়ের নাম সংশোধনের নিয়ম / 330"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "MobilefieldEmpty",
+      "mode": "OVERLAY",
+      "label": "Select / নিবন্ধিত ব্যক্তির নাম (বাংলা)"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "MobilewhyEmpty",
+      "mode": "OVERLAY",
+      "label": "Select / কারণ বেছে নিন"
+    },
+    {
+      "from": "Mobilebefore",
+      "to": "Mobileedit",
+      "mode": "PRESERVE",
+      "label": "নমুনা সংশোধন বসান"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilechange",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বদলান / 112"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilefield",
+      "mode": "OVERLAY",
+      "label": "নতুন বানান"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilemore",
+      "mode": "OVERLAY",
+      "label": "B2.3 / আরও তথ্য বা ঠিকানা সংশোধন / 326"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileremove",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাদ দিন / 94"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileproof",
+      "mode": "OVERLAY",
+      "label": "B2.3 / কোন প্রমাণপত্র লাগবে? / 326"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilephone",
+      "mode": "OVERLAY",
+      "label": "B2.3 / মোবাইল নম্বর যুক্ত না থাকলে / 330"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "B2.3 / প্রবাসীদের জন্য নির্দেশনা / 330"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileparents",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাবা বা মায়ের নাম সংশোধনের নিয়ম / 330"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilefield",
+      "mode": "OVERLAY",
+      "label": "Select / নিবন্ধিত ব্যক্তির নাম (বাংলা)"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobilewhy",
+      "mode": "OVERLAY",
+      "label": "Select / বানান ভুল"
+    },
+    {
+      "from": "Mobileedit",
+      "to": "Mobiledocument",
+      "mode": "NAVIGATE",
+      "label": "পরের ধাপ — কাগজপত্র"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobilefile",
+      "mode": "PRESERVE",
+      "label": "নমুনা ছবি"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileproof",
+      "mode": "OVERLAY",
+      "label": "কোন প্রমাণপত্র লাগবে?"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileedit",
+      "mode": "NAVIGATE",
+      "label": "তথ্য সংশোধনে ফিরুন"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobiledocument",
+      "to": "Mobilebadfile",
+      "mode": "OVERLAY",
+      "label": "যাচাই করতে এগিয়ে যান"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobilepreview",
+      "mode": "OVERLAY",
+      "label": "নমুনা ছবি"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "MobileremoveFile",
+      "mode": "OVERLAY",
+      "label": "ছবি বাদ দিন"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileretained",
+      "mode": "NAVIGATE",
+      "label": "তথ্য সংশোধনে ফিরুন"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobilefile",
+      "to": "Mobilereview",
+      "mode": "NAVIGATE",
+      "label": "যাচাই করতে এগিয়ে যান"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileretained",
+      "mode": "NAVIGATE",
+      "label": "সংশোধন বদলান"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobilefile",
+      "mode": "NAVIGATE",
+      "label": "প্রমাণপত্র বদলান"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobilefile",
+      "mode": "NAVIGATE",
+      "label": "আগের ধাপে ফিরুন"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobilereview",
+      "to": "Mobileverify",
+      "mode": "PRESERVE",
+      "label": "নমুনা কোড নিন"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileretained",
+      "mode": "NAVIGATE",
+      "label": "সংশোধন বদলান"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobilefile",
+      "mode": "NAVIGATE",
+      "label": "প্রমাণপত্র বদলান"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileready",
+      "mode": "PRESERVE",
+      "label": "নমুনা যাচাই কোড"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "MobileotpHelp",
+      "mode": "OVERLAY",
+      "label": "কোড নিয়ে সহায়তা"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobileverify",
+      "to": "Mobileready",
+      "mode": "PRESERVE",
+      "label": "নমুনা কোড বসান"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileretained",
+      "mode": "NAVIGATE",
+      "label": "সংশোধন বদলান"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobilefile",
+      "mode": "NAVIGATE",
+      "label": "প্রমাণপত্র বদলান"
+    },
+    {
+      "from": "Mobileready",
+      "to": "MobileotpHelp",
+      "mode": "OVERLAY",
+      "label": "কোড নিয়ে সহায়তা"
+    },
+    {
+      "from": "Mobileready",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobileready",
+      "to": "Mobiledone",
+      "mode": "NAVIGATE",
+      "label": "নমুনা আবেদন জমা দিন"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / হোমে ফিরুন / 326"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobilemenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobiledone",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilefound",
+      "mode": "PRESERVE",
+      "label": "জন্ম নিবন্ধন নম্বর"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilefound",
+      "mode": "PRESERVE",
+      "label": "জন্মতারিখ"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilenumber",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন নম্বর কোথায় পাব?"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilefound",
+      "mode": "PRESERVE",
+      "label": "নমুনা তথ্য বসান"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilemenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobileinvalid",
+      "to": "Mobilemissing",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilechange",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বদলান / 112"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "MobilefieldKept",
+      "mode": "OVERLAY",
+      "label": "নতুন বানান"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilemore",
+      "mode": "OVERLAY",
+      "label": "B2.3 / আরও তথ্য বা ঠিকানা সংশোধন / 326"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "MobileremoveKept",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাদ দিন / 94"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileproof",
+      "mode": "OVERLAY",
+      "label": "B2.3 / কোন প্রমাণপত্র লাগবে? / 326"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilephone",
+      "mode": "OVERLAY",
+      "label": "B2.3 / মোবাইল নম্বর যুক্ত না থাকলে / 330"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "B2.3 / প্রবাসীদের জন্য নির্দেশনা / 330"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileparents",
+      "mode": "OVERLAY",
+      "label": "B2.3 / বাবা বা মায়ের নাম সংশোধনের নিয়ম / 330"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "MobilecontinueMenu",
+      "mode": "OVERLAY",
+      "label": "মেনু / সেবা, প্রবেশগম্যতা, সহায়তা ও প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / সহায়তা / 80"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা / Accessibility options"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileaccess",
+      "mode": "OVERLAY",
+      "label": "প্রবেশগম্যতা"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileenglish",
+      "mode": "OVERLAY",
+      "label": "Switch to English"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilelogin",
+      "mode": "OVERLAY",
+      "label": "লগইন"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileprivacy",
+      "mode": "OVERLAY",
+      "label": "গোপনীয়তা"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilerules",
+      "mode": "OVERLAY",
+      "label": "আইন ও বিধিমালা"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "BDRIS / Government identity / 232"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "B2.3 / text / হোমে ফিরুন / 136"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "MobilefieldKept",
+      "mode": "OVERLAY",
+      "label": "Select / নিবন্ধিত ব্যক্তির নাম (বাংলা)"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "MobilewhyKept",
+      "mode": "OVERLAY",
+      "label": "Select / বানান ভুল"
+    },
+    {
+      "from": "Mobileretained",
+      "to": "Mobilefile",
+      "mode": "NAVIGATE",
+      "label": "সংযুক্ত ছবি দেখুন"
+    },
+    {
+      "from": "Mobilesearch",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilesearch",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Mobilesearch",
+      "to": "Mobilestatus",
+      "mode": "OVERLAY",
+      "label": "আবেদনের অবস্থা"
+    },
+    {
+      "from": "Mobilesearch",
+      "to": "Mobilecheck",
+      "mode": "OVERLAY",
+      "label": "জন্মসনদ যাচাই"
+    },
+    {
+      "from": "Mobilesearch",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobilemenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilemenu",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Mobilemenu",
+      "to": "Mobileoffice",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Mobilemenu",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilemenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "MobilecontinueMenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilecontinueMenu",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "আবেদনে ফিরুন"
+    },
+    {
+      "from": "MobilecontinueMenu",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা নিন"
+    },
+    {
+      "from": "MobilecontinueMenu",
+      "to": "Mobileabandon",
+      "mode": "OVERLAY",
+      "label": "হোমে ফিরুন"
+    },
+    {
+      "from": "Mobilehelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilehelp",
+      "to": "Mobileoffice",
+      "mode": "OVERLAY",
+      "label": "নিবন্ধন কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Mobilehelp",
+      "to": "Mobileabroad",
+      "mode": "OVERLAY",
+      "label": "প্রবাসীদের জন্য"
+    },
+    {
+      "from": "Mobilehelp",
+      "to": "Mobilephone",
+      "mode": "OVERLAY",
+      "label": "মোবাইল নম্বর যুক্ত নেই"
+    },
+    {
+      "from": "Mobilehelp",
+      "to": "Mobileparents",
+      "mode": "OVERLAY",
+      "label": "বাবা বা মায়ের নাম সংশোধন"
+    },
+    {
+      "from": "Mobilehelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobileoffice",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileoffice",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobileabroad",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileabroad",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobileparents",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileparents",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilephone",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilephone",
+      "to": "Mobileoffice",
+      "mode": "OVERLAY",
+      "label": "কার্যালয় খুঁজুন"
+    },
+    {
+      "from": "Mobilephone",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobileproof",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileproof",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobileaccess",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileaccess",
+      "to": "Mobilehelp",
+      "mode": "OVERLAY",
+      "label": "সহায়তা নিন"
+    },
+    {
+      "from": "Mobileaccess",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobileenglish",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileenglish",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "Return to Bangla"
+    },
+    {
+      "from": "Mobilelogin",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilelogin",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobileprivacy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileprivacy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilerules",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilerules",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobiledeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobiledeath",
+      "to": "MobilenewDeath",
+      "mode": "OVERLAY",
+      "label": "নতুন মৃত্যু নিবন্ধন"
+    },
+    {
+      "from": "Mobiledeath",
+      "to": "MobiledeathEdit",
+      "mode": "OVERLAY",
+      "label": "মৃত্যু নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "Mobiledeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "MobilefaqFix",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilefaqFix",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "MobilefaqFix",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobilenumber",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilenumber",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilefees",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilefees",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "MobilenewBirth",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilenewBirth",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "জন্ম নিবন্ধন সংশোধন"
+    },
+    {
+      "from": "MobilenewBirth",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "MobilenewDeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilenewDeath",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "MobiledeathEdit",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobiledeathEdit",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilestatus",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilestatus",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilecheck",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilecheck",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilereprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilereprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobileprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileprint",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilecancel",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilecancel",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilemissing",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilemissing",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "তথ্য দিতে ফিরুন"
+    },
+    {
+      "from": "Mobilepreview",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilepreview",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    },
+    {
+      "from": "Mobilebadfile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilebadfile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ছবি যোগ করতে ফিরুন"
+    },
+    {
+      "from": "MobileremoveFile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobileremoveFile",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ছবি রাখুন"
+    },
+    {
+      "from": "MobileremoveFile",
+      "to": "Mobiledocument",
+      "mode": "PRESERVE",
+      "label": "ছবি বাদ দিন"
+    },
+    {
+      "from": "Mobileremove",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileremove",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সংশোধন রাখুন"
+    },
+    {
+      "from": "Mobileremove",
+      "to": "Mobilebefore",
+      "mode": "PRESERVE",
+      "label": "বাদ দিন"
+    },
+    {
+      "from": "MobileremoveKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobileremoveKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সংশোধন রাখুন"
+    },
+    {
+      "from": "MobileremoveKept",
+      "to": "Mobilebefore",
+      "mode": "PRESERVE",
+      "label": "বাদ দিন"
+    },
+    {
+      "from": "Mobilechange",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilechange",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "এখানেই থাকুন"
+    },
+    {
+      "from": "Mobilechange",
+      "to": "Mobilelookup",
+      "mode": "NAVIGATE",
+      "label": "অন্য নিবন্ধন খুঁজুন"
+    },
+    {
+      "from": "Mobileabandon",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobileabandon",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "আবেদনে থাকুন"
+    },
+    {
+      "from": "Mobileabandon",
+      "to": "Mobilehome",
+      "mode": "NAVIGATE",
+      "label": "হোমে ফিরুন"
+    },
+    {
+      "from": "MobilefieldEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilefieldEmpty",
+      "to": "Mobileedit",
+      "mode": "PRESERVE",
+      "label": "তাসনীম আক্তার চৌধুরী"
+    },
+    {
+      "from": "MobilefieldEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "MobilewhyEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilewhyEmpty",
+      "to": "Mobileedit",
+      "mode": "PRESERVE",
+      "label": "বানান ভুল"
+    },
+    {
+      "from": "MobilewhyEmpty",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobilefield",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilefield",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সঠিক বানান রাখুন"
+    },
+    {
+      "from": "Mobilefield",
+      "to": "Mobileremove",
+      "mode": "OVERLAY",
+      "label": "সংশোধন বাদ দিন"
+    },
+    {
+      "from": "Mobilewhy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilewhy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বানান ভুল"
+    },
+    {
+      "from": "Mobilewhy",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "MobilefieldKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilefieldKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "সঠিক বানান রাখুন"
+    },
+    {
+      "from": "MobilefieldKept",
+      "to": "MobileremoveKept",
+      "mode": "OVERLAY",
+      "label": "সংশোধন বাদ দিন"
+    },
+    {
+      "from": "MobilewhyKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobilewhyKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বানান ভুল"
+    },
+    {
+      "from": "MobilewhyKept",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "ফিরে যান"
+    },
+    {
+      "from": "Mobilemore",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "Mobilemore",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "নাম সংশোধনে ফিরুন"
+    },
+    {
+      "from": "MobileotpHelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বন্ধ করুন"
+    },
+    {
+      "from": "MobileotpHelp",
+      "to": "close",
+      "mode": "CLOSE",
+      "label": "বুঝেছি"
+    }
+  ]
+}

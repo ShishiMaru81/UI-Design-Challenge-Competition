@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "Desktophome": {
+      "id": "2052994793:5",
+      "width": 1440,
+      "height": 1688,
+      "sheet": false,
+      "title": "A1.3  ·  Homepage  /  Desktop 1440",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1688
+    },
+    "Desktopedit": {
+      "id": "2052994793:467",
+      "width": 1440,
+      "height": 1444,
+      "sheet": false,
+      "title": "B2.3  ·  Birth correction  /  Desktop 1440",
+      "start": false,
+      "flow": "Desktop",
+      "content": 1444
+    },
+    "Mobilehome": {
+      "id": "2052994793:683",
+      "width": 390,
+      "height": 2168,
+      "sheet": false,
+      "title": "A1.3  ·  Homepage  /  Mobile 390",
+      "start": false,
+      "flow": "Mobile",
+      "content": 2168
+    },
+    "Mobileedit": {
+      "id": "2052994793:1053",
+      "width": 390,
+      "height": 1730,
+      "sheet": false,
+      "title": "B2.3  ·  Birth correction  /  Mobile 390",
+      "start": false,
+      "flow": "Mobile",
+      "content": 1730
+    }
+  },
+  "jumps": []
+}
